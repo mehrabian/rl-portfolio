@@ -1,0 +1,7 @@
+torch>=2.0
+gymnasium>=1.0
+box2d-py>=2.3.5
+pygame>=2.5
+numpy>=1.24
+matplotlib>=3.7
+wandb>=0.16

@@ -1,0 +1,21 @@
+{
+  "env_id": "CartPole-v1",
+  "seeds": [
+    1
+  ],
+  "final_returns": [
+    60.7
+  ],
+  "mean": 60.7,
+  "std": 0.0,
+  "target_return": 490.0,
+  "checkpoints": [
+    "/mnt/c/mnt/00-rl-portfolio/ppo-from-scratch/results/checkpoints/CartPole-v1__seed1.pt"
+  ],
+  "elapsed_sec": [
+    8.423779010772705
+  ],
+  "n_episodes": [
+    454
+  ]
+}

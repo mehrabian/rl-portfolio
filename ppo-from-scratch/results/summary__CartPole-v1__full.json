@@ -1,0 +1,41 @@
+{
+  "env_id": "CartPole-v1",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "final_returns": [
+    480.73,
+    490.08,
+    483.65,
+    459.63,
+    493.13
+  ],
+  "mean": 481.4440000000001,
+  "std": 11.767496930103697,
+  "target_return": 490.0,
+  "checkpoints": [
+    "/mnt/c/mnt/00-rl-portfolio/ppo-from-scratch/results/checkpoints/CartPole-v1__seed1.pt",
+    "/mnt/c/mnt/00-rl-portfolio/ppo-from-scratch/results/checkpoints/CartPole-v1__seed2.pt",
+    "/mnt/c/mnt/00-rl-portfolio/ppo-from-scratch/results/checkpoints/CartPole-v1__seed3.pt",
+    "/mnt/c/mnt/00-rl-portfolio/ppo-from-scratch/results/checkpoints/CartPole-v1__seed4.pt",
+    "/mnt/c/mnt/00-rl-portfolio/ppo-from-scratch/results/checkpoints/CartPole-v1__seed5.pt"
+  ],
+  "elapsed_sec": [
+    234.27758169174194,
+    217.27938675880432,
+    214.40243434906006,
+    209.6154773235321,
+    208.14978528022766
+  ],
+  "n_episodes": [
+    1557,
+    1587,
+    1515,
+    1520,
+    1531
+  ]
+}

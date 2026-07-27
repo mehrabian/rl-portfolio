@@ -1,0 +1,9 @@
+# Core (see README for optional extras)
+torch
+numpy
+pandas
+matplotlib
+gymnasium
+transformers
+datasets
+tqdm

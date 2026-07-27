@@ -1,0 +1,31 @@
+{
+  "env_id": "LunarLander-v3",
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "final_returns": [
+    54.40466012951271,
+    -10.832010199696747,
+    -22.97971154492478
+  ],
+  "mean": 6.8643127949637295,
+  "std": 33.97994634594923,
+  "target_return": 200.0,
+  "checkpoints": [
+    "/mnt/c/mnt/00-rl-portfolio/ppo-from-scratch/results/checkpoints/LunarLander-v3__seed1.pt",
+    "/mnt/c/mnt/00-rl-portfolio/ppo-from-scratch/results/checkpoints/LunarLander-v3__seed2.pt",
+    "/mnt/c/mnt/00-rl-portfolio/ppo-from-scratch/results/checkpoints/LunarLander-v3__seed3.pt"
+  ],
+  "elapsed_sec": [
+    283.8647475242615,
+    332.4323809146881,
+    344.069540977478
+  ],
+  "n_episodes": [
+    4414,
+    7381,
+    5824
+  ]
+}

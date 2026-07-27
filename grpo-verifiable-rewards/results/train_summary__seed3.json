@@ -1,0 +1,21 @@
+{
+  "model_name": "Qwen/Qwen2.5-0.5B-Instruct",
+  "seed": 3,
+  "n_train": 512,
+  "num_generations": 4,
+  "output_dir": "/mnt/c/mnt/00-rl-portfolio/grpo-verifiable-rewards/results/checkpoints/grpo__seed3",
+  "smoke": false,
+  "metrics": {
+    "train_runtime": 433.3914,
+    "train_samples_per_second": 0.591,
+    "train_steps_per_second": 0.074,
+    "total_flos": 0.0,
+    "train_loss": 0.023077800637111068
+  },
+  "beta": 0.04,
+  "learning_rate": 5e-07,
+  "reward_funcs": [
+    "exact_match_reward",
+    "format_reward"
+  ]
+}

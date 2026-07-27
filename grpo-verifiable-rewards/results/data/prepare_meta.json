@@ -1,0 +1,10 @@
+{
+  "dataset": "openai/gsm8k",
+  "config": "main",
+  "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+  "n_train": 512,
+  "n_test": 200,
+  "train_path": "/mnt/c/mnt/00-rl-portfolio/grpo-verifiable-rewards/results/data/gsm8k_train",
+  "test_path": "/mnt/c/mnt/00-rl-portfolio/grpo-verifiable-rewards/results/data/gsm8k_test",
+  "system_prompt": "You are a careful math tutor. Solve the problem step by step. Put the final numeric answer inside \\boxed{}."
+}
